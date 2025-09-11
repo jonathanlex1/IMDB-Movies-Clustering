@@ -3,3 +3,5 @@ pandas
 matplotlib
 seaborn
 forex-python
+scikit-learn
+yellowbrick
